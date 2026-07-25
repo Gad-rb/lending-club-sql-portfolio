@@ -4,6 +4,8 @@ Analysis of ~2.26M loans issued by Lending Club (2007–2018), covering schema
 design, joins, aggregations, window functions, and trend/variance analysis
 in PostgreSQL.
 
+> **Part two:** This SQL analysis has a companion predictive-modeling project — [lending-club-credit-risk-model](https://github.com/Gad-rb/lending-club-credit-risk-model) — which takes the same resolved-loan population into a scikit-learn model to predict default at origination.
+
 ## Dataset
 
 [Lending Club Loan Data](https://www.kaggle.com/datasets/wordsforthewise/lending-club)
